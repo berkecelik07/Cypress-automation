@@ -1,0 +1,20 @@
+{
+  "standard": {
+    "username": "student",
+    "password": "Password123",
+    "role": "standard",
+    "displayName": "Standard User"
+  },
+  "admin": {
+    "username": "admin",
+    "password": "AdminPass456",
+    "role": "admin",
+    "displayName": "Admin User"
+  },
+  "invalid": {
+    "username": "incorrectUser",
+    "password": "incorrectPassword",
+    "role": "invalid",
+    "displayName": "Invalid User"
+  }
+}
